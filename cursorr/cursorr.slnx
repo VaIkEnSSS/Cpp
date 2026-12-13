@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="cursorr/cursorr.vcxproj" Id="774403da-d99f-4df0-b2ef-8aae744f8d04" />
+</Solution>
