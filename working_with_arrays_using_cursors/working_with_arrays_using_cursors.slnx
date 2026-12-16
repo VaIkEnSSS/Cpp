@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="working_with_arrays_using_cursors/working_with_arrays_using_cursors.vcxproj" />
+</Solution>
