@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="linkss/linkss.vcxproj" Id="81af276c-ee07-4b05-aa7e-14890d452c48" />
+</Solution>
